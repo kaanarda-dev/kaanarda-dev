@@ -1,11 +1,11 @@
 <div align="center">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg">
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 1011px)" srcset="assets/banner-mobile.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-static.svg">
   <img src="assets/banner.svg" width="100%" alt="Kaan Arda, Computer Engineering Student. Network Engineering, Computer Vision, Artificial Intelligence.">
 </picture>
 
-<br>
+<br><br>
 
 <a href="https://kaanarda.kaan-arda205.workers.dev/"><img src="assets/button-portfolio.svg" height="42" alt="Personal Portfolio"></a>&nbsp;&nbsp;<a href="https://github.com/kaanarda-dev?tab=repositories"><img src="assets/button-repositories.svg" height="42" alt="GitHub Repositories"></a>
 
