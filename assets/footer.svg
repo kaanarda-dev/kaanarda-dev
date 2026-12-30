@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60" fill="none" role="img" aria-labelledby="t d">
+<title id="t">Decorative network line</title>
+<desc id="d">Decorative network line</desc>
+<defs><linearGradient id="line" x1="0" x2="1200" y1="0" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#00C896" stop-opacity="0"/><stop offset=".25" stop-color="#00C896"/><stop offset=".75" stop-color="#00C896"/><stop offset="1" stop-color="#00C896" stop-opacity="0"/></linearGradient></defs>
+<g stroke="url(#line)" stroke-width="2"><path d="M0 30.01L420 30L460 12H740L780 30L1200 30.01"/><path d="M420 30L460 48H740L780 30"/></g>
+<path d="M560 12H640M560 48H640" stroke="#D4AF37" stroke-width="2"/>
+<circle cx="420" cy="30" r="6" fill="#161B22" stroke="#00C896" stroke-width="2"/>
+<circle cx="460" cy="12" r="6" fill="#161B22" stroke="#00C896" stroke-width="2"/>
+<circle cx="460" cy="48" r="6" fill="#161B22" stroke="#00C896" stroke-width="2"/>
+<circle cx="740" cy="12" r="6" fill="#161B22" stroke="#00C896" stroke-width="2"/>
+<circle cx="740" cy="48" r="6" fill="#161B22" stroke="#00C896" stroke-width="2"/>
+<circle cx="780" cy="30" r="6" fill="#161B22" stroke="#00C896" stroke-width="2"/>
+</svg>
