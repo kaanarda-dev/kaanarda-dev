@@ -57,17 +57,19 @@ Through coursework, labs and self-study:
 <br>
 
 <details>
-<summary><b>Cisco Networking Academy coursework</b></summary>
+<summary><b>Education and completed courses</b></summary>
 <br>
 
-| Course | Credential |
-| --- | --- |
-| CCNA: Introduction to Networks | [Verify on Credly](https://www.credly.com/badges/98b36257-578e-4b12-b83f-b8df87d6d37f/public_url) |
-| Introduction to Cybersecurity | [Verify on Credly](https://www.credly.com/badges/628e2855-3e92-4464-8bfc-4f788fe80b6e/public_url) |
-| Linux Unhatched | [Verify on Credly](https://www.credly.com/badges/73a3734d-f568-457f-b252-1fa8383629d1/public_url) |
-| CyberOps Associate | No public badge |
+**BSc Computer Engineering**, Çanakkale Onsekiz Mart University, 2024–2028 (expected)
 
-These are course credentials, not the Cisco CCNA professional certification.
+Completed Cisco Networking Academy courses. Linked names open the Credly badge.
+
+- [CCNA: Introduction to Networks](https://www.credly.com/badges/98b36257-578e-4b12-b83f-b8df87d6d37f/public_url)
+- [Introduction to Cybersecurity](https://www.credly.com/badges/628e2855-3e92-4464-8bfc-4f788fe80b6e/public_url)
+- CyberOps Associate
+- [Linux Unhatched](https://www.credly.com/badges/73a3734d-f568-457f-b252-1fa8383629d1/public_url)
+
+These are course completions, not the Cisco CCNA professional certification.
 
 </details>
 
